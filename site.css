@@ -23,4 +23,5 @@ a{color:light-dark(#0b5f93,#7cc8f0)}
 footer{padding:28px 0 40px;font-size:15px}
 footer a{display:inline-block;padding:8px 0;margin-right:18px}
 a:focus-visible{outline:3px solid #ff7a1a;outline-offset:2px}
+ol,ul{padding-left:24px}
 @media(max-width:480px){nav a:first-child{flex-basis:100%;padding-bottom:0}article{grid-template-columns:minmax(0,1fr);gap:12px}}
