@@ -1,0 +1,6 @@
+# customercareone.com
+
+> A small set of simple apps.
+
+- [Shift Roster](https://shiftroster.customercareone.com/): free 24/7 shift roster generator for morning, evening, night and General shifts
+- [Crunch Studio](https://customercareone.com/CrunchStudio/): rhythm game for Android
